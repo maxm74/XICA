@@ -1,5 +1,7 @@
 XICA CHANGE LOG
 ======================
+2026/09/28 Delphi: Added Sane in Package and Tests
+
 2026/09/26 Sane Manager: Corrected the incorrect declaration of SANE_WordList array;
                          GetCapability with List/Range;
 

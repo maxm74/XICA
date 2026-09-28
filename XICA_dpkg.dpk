@@ -42,6 +42,7 @@ contains
   MM_OpenArrayList in 'src\MM_OpenArrayList.pas',
   DelphiCompatibility in 'src\DelphiCompatibility.pas',
   DelphiXMLConfig in 'src\DelphiXMLConfig.pas',
-  XICA_Twain in 'src\twain\XICA_Twain.pas';
+  XICA_Twain in 'src\twain\XICA_Twain.pas',
+  XICA_Sane in 'src\sane\XICA_Sane.pas';
 
 end.

@@ -279,13 +279,14 @@ end;
 procedure TXICATests.btDownloadClick(Sender: TObject);
 var
    c: Integer;
-   theExt: String = '';
+   theExt: String;
    curF, defF: TXICA_ImageFormat;
    listF: TXICA_ImageFormats;
 
 begin
    if (selItem <> nil) then
    try
+     theExt:= '';
      Memo1.Lines.Add('Downloading From  '+curNameM+'.'+curNameD+'.'+curNameI);
      selItem.GetImageFormat(curF, defF, listF);
      selItem.SetPages(0);
