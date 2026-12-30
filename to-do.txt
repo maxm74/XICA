@@ -1,7 +1,20 @@
 XICA TO-DO
 ======================
 
-Add a Platform Unit with Device Manager Register (WIA,Twain under Windows; SANE under Linux; etc...)
+Types:
+  Move Params values to protected and create public Properties
+
+  Keep the Params values ​​synchronized whenever a Get/Set operation is performed on a Item
+    (remove 'abstract' from the methods and copy only the value into the base class,
+     derived class perform operation on device and call inherited method if success)
+
+
+Package:
+  Add a Platform Unit with Device Manager Register (WIA,Twain under Windows; SANE under Linux; etc...)
+
+WIA:
+  Is the 'Device Type' value a flag? The documentation says no, but in reality, it seems to be one.
+  (for example, HP in office or Epson for slides Jack).
 
 BUGS:
 
